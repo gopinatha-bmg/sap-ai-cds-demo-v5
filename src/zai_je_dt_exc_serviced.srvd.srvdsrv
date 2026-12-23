@@ -1,0 +1,4 @@
+@EndUserText.label: 'Journal Entry Date / Reference Exceptions'
+define service ZAI_JE_DT_EXC_SERVICED {
+  expose ZAI_JE_DT_EXC;
+}
